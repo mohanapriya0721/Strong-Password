@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster&family=Outfit:wght@100..900&family=Slabo+27px&family=Sofia+Sans+Semi+Condensed:ital,wght@0,1..1000;1,1..1000&display=swap');
+@import "tailwindcss";
+
+*{
+  font-family: "Inter", sans-serif;
+}
+body{
+  background-color: aliceblue;
+  padding: 25px;
+  margin: 20px;
+}
+.checkbox-group input{
+  color:rgb(57, 130, 226)
+}
